@@ -1,6 +1,6 @@
 {
-  "last_update": "16/12/2026 03:33",
-  "total_jobs": 25,
+  "last_update": "16/12/2026 18:44",
+  "total_jobs": 27,
   "jobs": [
     {
       "title": "Operarios de Deposito Eventual Inmediato Puerto Madryn",
@@ -129,21 +129,21 @@
       "source": "Computrabajo"
     },
     {
-      "title": "Senior Full Stack Engineer ID105572",
-      "company": "AgileEngine",
-      "location": "Puerto Madryn, Chubut",
-      "description": "Nueva oportunidad para Senior Full Stack Engineer ID105572 en AgileEngine vía LinkedIn.",
-      "date": "2026-12-16",
-      "url": "https://ar.linkedin.com/jobs/view/senior-full-stack-engineer-id105572-at-agileengine-4501260463",
-      "source": "LinkedIn"
-    },
-    {
       "title": "Senior Backend Engineer ID105573",
       "company": "AgileEngine",
       "location": "Puerto Madryn, Chubut",
       "description": "Nueva oportunidad para Senior Backend Engineer ID105573 en AgileEngine vía LinkedIn.",
       "date": "2026-12-16",
       "url": "https://ar.linkedin.com/jobs/view/senior-backend-engineer-id105573-at-agileengine-4501251780",
+      "source": "LinkedIn"
+    },
+    {
+      "title": "Senior Full Stack Engineer ID105572",
+      "company": "AgileEngine",
+      "location": "Puerto Madryn, Chubut",
+      "description": "Nueva oportunidad para Senior Full Stack Engineer ID105572 en AgileEngine vía LinkedIn.",
+      "date": "2026-12-16",
+      "url": "https://ar.linkedin.com/jobs/view/senior-full-stack-engineer-id105572-at-agileengine-4501260463",
       "source": "LinkedIn"
     },
     {
@@ -171,6 +171,15 @@
       "description": "Nueva oportunidad para Senior Backend Engineer ID105570 en AgileEngine vía LinkedIn.",
       "date": "2026-12-16",
       "url": "https://ar.linkedin.com/jobs/view/senior-backend-engineer-id105570-at-agileengine-4501271213",
+      "source": "LinkedIn"
+    },
+    {
+      "title": "Senior Data Analyst ID102546",
+      "company": "AgileEngine",
+      "location": "Puerto Madryn, Chubut",
+      "description": "Nueva oportunidad para Senior Data Analyst ID102546 en AgileEngine vía LinkedIn.",
+      "date": "2026-12-16",
+      "url": "https://ar.linkedin.com/jobs/view/senior-data-analyst-id102546-at-agileengine-4492599456",
       "source": "LinkedIn"
     },
     {
@@ -216,6 +225,15 @@
       "description": "Nueva oportunidad para Senior Salesforce Engineer ID101230 en AgileEngine vía LinkedIn.",
       "date": "2026-12-16",
       "url": "https://ar.linkedin.com/jobs/view/senior-salesforce-engineer-id101230-at-agileengine-4501492479",
+      "source": "LinkedIn"
+    },
+    {
+      "title": "Senior Salesforce Data Cloud Engineer ID102090",
+      "company": "AgileEngine",
+      "location": "Puerto Madryn, Chubut",
+      "description": "Nueva oportunidad para Senior Salesforce Data Cloud Engineer ID102090 en AgileEngine vía LinkedIn.",
+      "date": "2026-12-16",
+      "url": "https://ar.linkedin.com/jobs/view/senior-salesforce-data-cloud-engineer-id102090-at-agileengine-4502159987",
       "source": "LinkedIn"
     },
     {
